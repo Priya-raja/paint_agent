@@ -156,7 +156,7 @@ Your entire response should be a single line starting with either FUNCTION_CALL:
 
                 # The task query
                 query = """Open the drawing app, draw a rectangle at coordinates (200, 150) to (600, 450), 
-                        then call the add function with numbers 50 and 75, 
+                        then call the add function with the numbers 50 and 75,
                         and write the result inside the rectangle."""
                 
                 print("TASK:", query)
